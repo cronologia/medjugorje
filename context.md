@@ -20,7 +20,7 @@ does the most favourable Church act, by its own text.
 - **The object discipline (ADR-0007) is the heart of this repo.** Three
   objects recur and are never merged: (1) the supernatural character of the
   reported apparitions and messages — never affirmed by any authority, and
-  under the 2024 Norms art. 23 a supernaturality declaration is, as a rule,
+  under no. 23 (Part I) of the 2024 Norms a supernaturality declaration is, as a rule,
   never issued; (2) worship, devotion and pilgrimage at Medjugorje — the
   object of the Hoser missions, the 2019 pilgrimage authorization and the 2024
   *nihil obstat*, all `adjacent` or favourable-about-the-devotion; (3) named
@@ -40,11 +40,19 @@ does the most favourable Church act, by its own text.
   judgment as "the position of this Curia". Both are documented; the dataset
   records both and resolves nothing.
 - **The Ruini commission** (2010–2014): constitution and delivery are
-  documented (the 2010 communiqué names no members); the findings were never
-  published. The 13–1–1 vote on the first seven days and the doubts about the
-  later phase are **Tornielli's 2017 leak** — always labeled leak-reported,
-  partially echoed only by Francis's non-magisterial in-flight remarks of
-  13 May 2017.
+  documented (the 17 March 2010 communiqué names only Ruini; the one of
+  13 April 2010 names the members and experts). The report was never published.
+  Its votes — 13–1–1 on the first seven reported apparitions — were **leaked by
+  Tornielli in 2017 and read out by the DDF's Prefect on 19 September 2024**,
+  with 2–12 on the later phase, in words that "do not constitute an official
+  document". Francis's in-flight account of 13 May 2017 says that on the first
+  apparitions the report "more or less says that the investigation needs to
+  continue"; the dataset records both.
+- **The 2024 *nihil obstat* is two acts**: the DDF Note finds the conditions
+  present (§39) and leaves the decree to the Bishop of Mostar-Duvno; Bishop
+  Palić issued it the same day.
+- **Apostolic Visitor**: Hoser (2018–2021), Cavalli (2021–2026), Cavina since
+  31 October 2026.
 - **Seer-reported structure**: ten secrets per seer; daily apparitions cease
   at the tenth (Mirjana 1982, Ivanka 1985, Jakov 1998; Vicka, Ivan and Marija
   continue daily). The message series (Thursday 1984, 25th-of-month 1987,
@@ -104,24 +112,21 @@ does the most favourable Church act, by its own text.
 - Zovko's later canonical status (reported 1990s–2000s faculty restrictions) —
   conflicting accounts between devotional defenders and the Mostar chancery;
   flagged in his figure entry.
-- Cavalli's appointment date (27 Nov 2021) — per the Holy See daily bulletin,
-  not directly reached; flagged until cited to the bulletin.
 - Žanić's 1981→1984 reversal — two competing explanations (police pressure vs
-  the Ivica Vego affair and the taped interviews); perspectives, not facts.
+  the Ivica Vego affair and the taped interviews); perspectives, not facts. Žanić's 1990 statement denies having believed at
+  first.
 - The Zadar vote (19–1) comes from secondary accounts, not the declaration
   text.
 
-## Current state (2026-08, English bootstrap wave)
+## Current state (2026-12, after the deep-review corrections)
 
-- 36 events, 13 figures, 6 organizations, 10 facts, 41 references, a
-  7-item disambiguation block and a 12-rung `approvalLadder` (the ladder and
+- 38 events, 13 figures, 6 organizations, 10 facts, 52 references, a
+  7-item disambiguation block and a 13-rung `approvalLadder` (the ladder and
   the chronology are the two header chips).
 - No `meta.threads` taxonomy yet: declaring lanes over a chronology this
   contested is an editorial act that deserves its own ticket, and none has
   decided it. No placesMap/tier map/lineage/branchTimeline/numbersChart.
-- **es/pt caches are not yet authored** — `data/i18n/{es,pt}.json` are the
-  template stubs, so the i18n-completeness tests fail by design until the
-  translation wave. Everything else in the gate is green.
+- `data/i18n/{es,pt}.json` are complete; change them with the English.
 - Informal statements (Žanić 1981, Francis in-flight 2017) are chronology
   events but **not ladder rungs** — they are not acts of judgment, and the
   ladder note says so.

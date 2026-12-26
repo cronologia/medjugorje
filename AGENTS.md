@@ -291,7 +291,8 @@ fact sources. On top of them, the subject-specific rules of this repo:
 2. **An approval is an act about an object (ADR-0007).** The ladder's three
    objects — supernatural character, devotion/pilgrimage, named persons — are
    never merged. Pastoral acts (the Hoser missions, the 2019 pilgrimage
-   authorization) are `adjacent`; the 2024 nihil obstat is favourable about
+   authorization) are `adjacent`; the 2024 nihil obstat — two acts, the DDF Note and the Bishop of
+   Mostar-Duvno's decree of the same day — is favourable about
    the devotion and expressly not a supernaturality declaration; the Vlašić
    acts are person-rungs. Informal spoken statements (Žanić 1981, Francis
    in-flight 2017) are chronology events, never rungs — they are not acts.
@@ -301,10 +302,14 @@ fact sources. On top of them, the subject-specific rules of this repo:
    hosting online; the diocesan site md-tm.ba is unreachable from this
    environment (see context.md). Cite the labeled mirror, say it is a mirror,
    and never upgrade a mirror to "the diocese states".
-4. **The Ruini votes are leak-reported.** The commission's findings were never
-   published; all vote figures are Tornielli 2017. Every use must carry that
-   label. The commission's membership beyond Ruini is press reporting, not
-   the communiqué.
+4. **The Ruini votes: leaked in 2017, read out by the Prefect in 2024, report
+   unpublished.** Every use must carry that label. The votes first appeared in
+   Tornielli's leak (`cna-ruini-2017`); Cardinal Fernández read them out at the
+   19 September 2024 press conference (`ddf-press-conf-2024`), in words he said
+   "do not constitute an official document". Never call them a published
+   finding or an act of the Church. The commission's members are named in the
+   Holy See communiqué of 13 April 2010 (`press-2010-ruini-members`), not in
+   the one of 17 March that announced it.
 5. **Numbers name their counters.** Pilgrim and Communion figures are the
    shrine's own registers or named estimates; no independent count exists.
    Never present a total without its counting authority.

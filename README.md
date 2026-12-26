@@ -24,18 +24,20 @@ the Church's own, and the ladder of Church acts is the spine of the repo:
   not be affirmed that one is dealing with supernatural apparitions and
   revelations" (*non constat de supernaturalitate*) — remained the operative
   judgment, cited by the CDF itself (Bertone letter, 1998), for 33 years.
-- **2010–2014:** the Ruini commission delivered findings that were **never
-  published**; every vote figure in circulation is a 2017 press leak
-  (Tornielli), and the dataset labels it leak-reported wherever it appears.
+- **2010–2014:** the Ruini commission delivered a report that has **never been
+  published**; its votes were leaked in 2017 (Tornielli) and read out by the
+  DDF's Prefect at a Holy See press conference on 19 September 2024, in words
+  that "do not constitute an official document".
 - **2017–2019:** the Hoser missions and the 2019 pilgrimage authorization are
   **pastoral acts by their own texts** ("an exclusively pastoral character";
   "not… an authentication") — they carry `adjacent` status on the ladder, not
   approval.
-- **19 September 2024:** the DDF Note "The Queen of Peace" grants a *nihil
-  obstat* to the devotion — and states in the same paragraph that this "does
-  not imply a declaration of the supernatural character of the phenomenon."
-  Under the 2024 Norms (art. 23), such a declaration is, as a rule, never
-  issued by anyone.
+- **19 September 2024:** the DDF Note "The Queen of Peace" finds the
+  conditions present for a *nihil obstat* on the devotion, and the Bishop of
+  Mostar-Duvno, Petar Palić, decrees it the same day — both texts saying that
+  it implies no declaration of the supernatural character of the phenomenon.
+  Under the 2024 Norms (no. 23, Part I), such a declaration is, as a rule, not
+  issued, though the Holy Father can authorize a special procedure.
 - **Person-acts are kept apart from the case.** The three Roman acts about
   Tomislav Vlašić (2008 CDF decree, 2009 laicization at his own request, 2020
   declaration of excommunication) judge a man's doctrine and conduct, not the
